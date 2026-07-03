@@ -1,0 +1,13 @@
+{
+  "name": "oxford3000-word-adventure",
+  "version": "1.0.0",
+  "description": "أكسفورد 3000 - مغامرة الكلمات (تطبيق أندرويد مبني من صفحة HTML باستخدام Cordova)",
+  "displayName": "أكسفورد 3000",
+  "scripts": {
+    "build:android": "cordova build android"
+  },
+  "devDependencies": {
+    "cordova": "^12.0.0",
+    "cordova-android": "^12.0.1"
+  }
+}
